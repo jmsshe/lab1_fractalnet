@@ -1,0 +1,6 @@
+# GPU packages: install from https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.5.4
+pillow==13.0.0
+matplotlib==3.11.2

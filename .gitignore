@@ -1,0 +1,40 @@
+# Окружения и кэши
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.matplotlib/
+.DS_Store
+.vscode/
+.idea/
+
+# Фотографии и большие веса остаются локально
+data/
+runs/
+*.pth
+*.pt
+*.ckpt
+*.zip
+*.tar
+*.tar.gz
+
+# Этот небольшой исходный слой нужен для одинакового старта A и B
+!initial_classifier.pth
+
+# Промежуточная диагностика
+results/data_audit.json
+results/optimizer_check.json
+results/batch_*
+results/smoke*/
+*.log
+
+# Отчёт хранится рядом с проектом
+report/
+*.docx
+*.pdf
+~$*
+
+# Локальные настройки доступа
+.env
+.env.*
+!.env.example

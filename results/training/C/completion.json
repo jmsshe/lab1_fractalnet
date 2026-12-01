@@ -1,0 +1,6 @@
+{
+  "reason": "epoch_limit",
+  "last_epoch": 30,
+  "best_epoch": 28,
+  "best_f1": 0.28410411745125747
+}

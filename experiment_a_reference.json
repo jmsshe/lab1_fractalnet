@@ -1,0 +1,54 @@
+{
+  "experiment": "A: pretrained FractalNet + Adam",
+  "initialization": "ImageNet100 pretrained weights",
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0,
+  "scheduler": null,
+  "loss": "CrossEntropyLoss",
+  "batch_size": 4,
+  "seed": 42,
+  "device": "mps",
+  "image_size": 160,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "all_layers_trainable": true,
+  "drop_path": false,
+  "architecture_source": "ABrain-One/nn-dataset FractalNet, 5 blocks, 3 columns",
+  "train_transform": "RandomResizedCrop(160, scale=(0.5,1.0)), RandomHorizontalFlip(0.5), ToTensor, Normalize",
+  "eval_transform": "Resize(184), CenterCrop(160), ToTensor, Normalize",
+  "best_model_selection": "highest validation macro F1; first epoch wins ties",
+  "macro_classes": 120,
+  "zero_division": 0,
+  "debug": false,
+  "torch": "2.15.0",
+  "python": "3.12.14",
+  "hardware": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "fingerprints": {
+    "FractalNet.pth": "6e6c1108794344f9de6a1dc979f7d41acf88c874055b0713e60f442d1c96cf45",
+    "fractalnet_source.py": "02158d57f0b0ba281247e498d6abdb7b755ff25e9bc2dbe1a243f46ffefb717c",
+    "main.py": "5619dd02114aab6a3949f67a728a5ea04a6f802eac8e96117d8fb89f99ec2b5b",
+    "data.py": "19249c837fa6d154b089e40a8a86f1a12ff20baf432ff4872f9f81d369bebb55",
+    "metrics.py": "79d7f01da54421b9bd6233b2405686fb2c7a8cb6f835b8dc3ca5fbf661bb4961",
+    "train.py": "3f3abbf2b072cfacf276b85e358a69c7d1c5346bf760581d08ce3b346b8c7c80",
+    "plot_history.py": "d3c1aafd124283e260f0a2092e7e0a36bdbafa08f75057eedcae046514e32511",
+    "splits/train.csv": "e724c28ed458560be7e32c65559c0c4dbf9009781f2accdfe282548ccb2dfbef",
+    "splits/validation.csv": "1740233d07b1eb012b0ac1a5273fe595afacb5a19740594a52045473b6249d61",
+    "splits/class_to_idx.json": "a72dabcd93183a0210b5089127ff045a9be38f8b3f62ba647ea08a0b661c859a"
+  },
+  "initial_classifier_sha256": "2f2528f927ec29444064c060210729e8b1e34e03789ae7524a1fdcf461f91c9a"
+}

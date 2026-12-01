@@ -1,0 +1,637 @@
+{
+  "seed": 42,
+  "source_images": 20580,
+  "removed_same_label_exact_copies": 52,
+  "excluded_conflicting_label_images": 74,
+  "excluded_unreadable_images": 0,
+  "retained_images": 20454,
+  "classes": 120,
+  "splits": {
+    "train": {
+      "images": 14318,
+      "percent": 70.001,
+      "classes": 120
+    },
+    "validation": {
+      "images": 3068,
+      "percent": 14.9995,
+      "classes": 120
+    },
+    "test": {
+      "images": 3068,
+      "percent": 14.9995,
+      "classes": 120
+    }
+  },
+  "per_class": {
+    "n02085620-Chihuahua": {
+      "train": 106,
+      "validation": 23,
+      "test": 23
+    },
+    "n02085782-Japanese_spaniel": {
+      "train": 127,
+      "validation": 27,
+      "test": 27
+    },
+    "n02085936-Maltese_dog": {
+      "train": 176,
+      "validation": 38,
+      "test": 38
+    },
+    "n02086079-Pekinese": {
+      "train": 104,
+      "validation": 22,
+      "test": 23
+    },
+    "n02086240-Shih-Tzu": {
+      "train": 149,
+      "validation": 32,
+      "test": 32
+    },
+    "n02086646-Blenheim_spaniel": {
+      "train": 130,
+      "validation": 28,
+      "test": 27
+    },
+    "n02086910-papillon": {
+      "train": 137,
+      "validation": 29,
+      "test": 29
+    },
+    "n02087046-toy_terrier": {
+      "train": 120,
+      "validation": 26,
+      "test": 26
+    },
+    "n02087394-Rhodesian_ridgeback": {
+      "train": 120,
+      "validation": 26,
+      "test": 26
+    },
+    "n02088094-Afghan_hound": {
+      "train": 167,
+      "validation": 36,
+      "test": 36
+    },
+    "n02088238-basset": {
+      "train": 123,
+      "validation": 26,
+      "test": 26
+    },
+    "n02088364-beagle": {
+      "train": 137,
+      "validation": 29,
+      "test": 29
+    },
+    "n02088466-bloodhound": {
+      "train": 130,
+      "validation": 28,
+      "test": 27
+    },
+    "n02088632-bluetick": {
+      "train": 118,
+      "validation": 25,
+      "test": 25
+    },
+    "n02089078-black-and-tan_coonhound": {
+      "train": 111,
+      "validation": 24,
+      "test": 24
+    },
+    "n02089867-Walker_hound": {
+      "train": 106,
+      "validation": 23,
+      "test": 23
+    },
+    "n02089973-English_foxhound": {
+      "train": 110,
+      "validation": 24,
+      "test": 23
+    },
+    "n02090379-redbone": {
+      "train": 102,
+      "validation": 22,
+      "test": 22
+    },
+    "n02090622-borzoi": {
+      "train": 106,
+      "validation": 23,
+      "test": 22
+    },
+    "n02090721-Irish_wolfhound": {
+      "train": 153,
+      "validation": 33,
+      "test": 32
+    },
+    "n02091032-Italian_greyhound": {
+      "train": 127,
+      "validation": 27,
+      "test": 28
+    },
+    "n02091134-whippet": {
+      "train": 130,
+      "validation": 28,
+      "test": 28
+    },
+    "n02091244-Ibizan_hound": {
+      "train": 132,
+      "validation": 28,
+      "test": 28
+    },
+    "n02091467-Norwegian_elkhound": {
+      "train": 137,
+      "validation": 29,
+      "test": 30
+    },
+    "n02091635-otterhound": {
+      "train": 106,
+      "validation": 23,
+      "test": 22
+    },
+    "n02091831-Saluki": {
+      "train": 139,
+      "validation": 30,
+      "test": 30
+    },
+    "n02092002-Scottish_deerhound": {
+      "train": 160,
+      "validation": 34,
+      "test": 35
+    },
+    "n02092339-Weimaraner": {
+      "train": 112,
+      "validation": 24,
+      "test": 24
+    },
+    "n02093256-Staffordshire_bullterrier": {
+      "train": 106,
+      "validation": 23,
+      "test": 23
+    },
+    "n02093428-American_Staffordshire_terrier": {
+      "train": 113,
+      "validation": 24,
+      "test": 24
+    },
+    "n02093647-Bedlington_terrier": {
+      "train": 125,
+      "validation": 27,
+      "test": 27
+    },
+    "n02093754-Border_terrier": {
+      "train": 120,
+      "validation": 26,
+      "test": 26
+    },
+    "n02093859-Kerry_blue_terrier": {
+      "train": 125,
+      "validation": 27,
+      "test": 26
+    },
+    "n02093991-Irish_terrier": {
+      "train": 117,
+      "validation": 25,
+      "test": 25
+    },
+    "n02094114-Norfolk_terrier": {
+      "train": 119,
+      "validation": 26,
+      "test": 25
+    },
+    "n02094258-Norwich_terrier": {
+      "train": 128,
+      "validation": 27,
+      "test": 28
+    },
+    "n02094433-Yorkshire_terrier": {
+      "train": 115,
+      "validation": 25,
+      "test": 24
+    },
+    "n02095314-wire-haired_fox_terrier": {
+      "train": 106,
+      "validation": 23,
+      "test": 23
+    },
+    "n02095570-Lakeland_terrier": {
+      "train": 135,
+      "validation": 29,
+      "test": 29
+    },
+    "n02095889-Sealyham_terrier": {
+      "train": 139,
+      "validation": 30,
+      "test": 30
+    },
+    "n02096051-Airedale": {
+      "train": 141,
+      "validation": 30,
+      "test": 31
+    },
+    "n02096177-cairn": {
+      "train": 138,
+      "validation": 30,
+      "test": 29
+    },
+    "n02096294-Australian_terrier": {
+      "train": 137,
+      "validation": 29,
+      "test": 30
+    },
+    "n02096437-Dandie_Dinmont": {
+      "train": 126,
+      "validation": 27,
+      "test": 27
+    },
+    "n02096585-Boston_bull": {
+      "train": 127,
+      "validation": 27,
+      "test": 28
+    },
+    "n02097047-miniature_schnauzer": {
+      "train": 107,
+      "validation": 23,
+      "test": 23
+    },
+    "n02097130-giant_schnauzer": {
+      "train": 109,
+      "validation": 23,
+      "test": 23
+    },
+    "n02097209-standard_schnauzer": {
+      "train": 107,
+      "validation": 23,
+      "test": 23
+    },
+    "n02097298-Scotch_terrier": {
+      "train": 110,
+      "validation": 24,
+      "test": 23
+    },
+    "n02097474-Tibetan_terrier": {
+      "train": 143,
+      "validation": 31,
+      "test": 30
+    },
+    "n02097658-silky_terrier": {
+      "train": 127,
+      "validation": 27,
+      "test": 28
+    },
+    "n02098105-soft-coated_wheaten_terrier": {
+      "train": 108,
+      "validation": 23,
+      "test": 23
+    },
+    "n02098286-West_Highland_white_terrier": {
+      "train": 118,
+      "validation": 25,
+      "test": 25
+    },
+    "n02098413-Lhasa": {
+      "train": 130,
+      "validation": 28,
+      "test": 28
+    },
+    "n02099267-flat-coated_retriever": {
+      "train": 106,
+      "validation": 23,
+      "test": 23
+    },
+    "n02099429-curly-coated_retriever": {
+      "train": 105,
+      "validation": 23,
+      "test": 22
+    },
+    "n02099601-golden_retriever": {
+      "train": 105,
+      "validation": 23,
+      "test": 22
+    },
+    "n02099712-Labrador_retriever": {
+      "train": 120,
+      "validation": 26,
+      "test": 25
+    },
+    "n02099849-Chesapeake_Bay_retriever": {
+      "train": 117,
+      "validation": 25,
+      "test": 25
+    },
+    "n02100236-German_short-haired_pointer": {
+      "train": 106,
+      "validation": 23,
+      "test": 23
+    },
+    "n02100583-vizsla": {
+      "train": 108,
+      "validation": 23,
+      "test": 23
+    },
+    "n02100735-English_setter": {
+      "train": 113,
+      "validation": 24,
+      "test": 24
+    },
+    "n02100877-Irish_setter": {
+      "train": 109,
+      "validation": 23,
+      "test": 23
+    },
+    "n02101006-Gordon_setter": {
+      "train": 107,
+      "validation": 23,
+      "test": 23
+    },
+    "n02101388-Brittany_spaniel": {
+      "train": 106,
+      "validation": 23,
+      "test": 23
+    },
+    "n02101556-clumber": {
+      "train": 104,
+      "validation": 22,
+      "test": 23
+    },
+    "n02102040-English_springer": {
+      "train": 111,
+      "validation": 24,
+      "test": 23
+    },
+    "n02102177-Welsh_springer_spaniel": {
+      "train": 104,
+      "validation": 22,
+      "test": 23
+    },
+    "n02102318-cocker_spaniel": {
+      "train": 111,
+      "validation": 24,
+      "test": 24
+    },
+    "n02102480-Sussex_spaniel": {
+      "train": 105,
+      "validation": 23,
+      "test": 22
+    },
+    "n02102973-Irish_water_spaniel": {
+      "train": 104,
+      "validation": 22,
+      "test": 22
+    },
+    "n02104029-kuvasz": {
+      "train": 105,
+      "validation": 22,
+      "test": 23
+    },
+    "n02104365-schipperke": {
+      "train": 106,
+      "validation": 23,
+      "test": 22
+    },
+    "n02105056-groenendael": {
+      "train": 104,
+      "validation": 22,
+      "test": 22
+    },
+    "n02105162-malinois": {
+      "train": 104,
+      "validation": 22,
+      "test": 23
+    },
+    "n02105251-briard": {
+      "train": 106,
+      "validation": 23,
+      "test": 22
+    },
+    "n02105412-kelpie": {
+      "train": 107,
+      "validation": 23,
+      "test": 23
+    },
+    "n02105505-komondor": {
+      "train": 108,
+      "validation": 23,
+      "test": 23
+    },
+    "n02105641-Old_English_sheepdog": {
+      "train": 118,
+      "validation": 25,
+      "test": 26
+    },
+    "n02105855-Shetland_sheepdog": {
+      "train": 110,
+      "validation": 24,
+      "test": 23
+    },
+    "n02106030-collie": {
+      "train": 103,
+      "validation": 22,
+      "test": 22
+    },
+    "n02106166-Border_collie": {
+      "train": 101,
+      "validation": 22,
+      "test": 21
+    },
+    "n02106382-Bouvier_des_Flandres": {
+      "train": 105,
+      "validation": 22,
+      "test": 23
+    },
+    "n02106550-Rottweiler": {
+      "train": 106,
+      "validation": 23,
+      "test": 23
+    },
+    "n02106662-German_shepherd": {
+      "train": 106,
+      "validation": 23,
+      "test": 23
+    },
+    "n02107142-Doberman": {
+      "train": 105,
+      "validation": 22,
+      "test": 23
+    },
+    "n02107312-miniature_pinscher": {
+      "train": 129,
+      "validation": 28,
+      "test": 27
+    },
+    "n02107574-Greater_Swiss_Mountain_dog": {
+      "train": 118,
+      "validation": 25,
+      "test": 25
+    },
+    "n02107683-Bernese_mountain_dog": {
+      "train": 151,
+      "validation": 32,
+      "test": 33
+    },
+    "n02107908-Appenzeller": {
+      "train": 104,
+      "validation": 22,
+      "test": 23
+    },
+    "n02108000-EntleBucher": {
+      "train": 141,
+      "validation": 30,
+      "test": 30
+    },
+    "n02108089-boxer": {
+      "train": 106,
+      "validation": 23,
+      "test": 22
+    },
+    "n02108422-bull_mastiff": {
+      "train": 109,
+      "validation": 23,
+      "test": 24
+    },
+    "n02108551-Tibetan_mastiff": {
+      "train": 106,
+      "validation": 23,
+      "test": 23
+    },
+    "n02108915-French_bulldog": {
+      "train": 111,
+      "validation": 24,
+      "test": 24
+    },
+    "n02109047-Great_Dane": {
+      "train": 109,
+      "validation": 23,
+      "test": 24
+    },
+    "n02109525-Saint_Bernard": {
+      "train": 118,
+      "validation": 25,
+      "test": 26
+    },
+    "n02109961-Eskimo_dog": {
+      "train": 104,
+      "validation": 22,
+      "test": 22
+    },
+    "n02110063-malamute": {
+      "train": 125,
+      "validation": 27,
+      "test": 26
+    },
+    "n02110185-Siberian_husky": {
+      "train": 133,
+      "validation": 28,
+      "test": 29
+    },
+    "n02110627-affenpinscher": {
+      "train": 105,
+      "validation": 22,
+      "test": 23
+    },
+    "n02110806-basenji": {
+      "train": 146,
+      "validation": 31,
+      "test": 32
+    },
+    "n02110958-pug": {
+      "train": 140,
+      "validation": 30,
+      "test": 30
+    },
+    "n02111129-Leonberg": {
+      "train": 147,
+      "validation": 31,
+      "test": 32
+    },
+    "n02111277-Newfoundland": {
+      "train": 137,
+      "validation": 29,
+      "test": 29
+    },
+    "n02111500-Great_Pyrenees": {
+      "train": 149,
+      "validation": 32,
+      "test": 32
+    },
+    "n02111889-Samoyed": {
+      "train": 153,
+      "validation": 33,
+      "test": 32
+    },
+    "n02112018-Pomeranian": {
+      "train": 153,
+      "validation": 33,
+      "test": 33
+    },
+    "n02112137-chow": {
+      "train": 137,
+      "validation": 29,
+      "test": 30
+    },
+    "n02112350-keeshond": {
+      "train": 111,
+      "validation": 24,
+      "test": 23
+    },
+    "n02112706-Brabancon_griffon": {
+      "train": 102,
+      "validation": 22,
+      "test": 22
+    },
+    "n02113023-Pembroke": {
+      "train": 127,
+      "validation": 27,
+      "test": 27
+    },
+    "n02113186-Cardigan": {
+      "train": 108,
+      "validation": 23,
+      "test": 23
+    },
+    "n02113624-toy_poodle": {
+      "train": 104,
+      "validation": 22,
+      "test": 22
+    },
+    "n02113712-miniature_poodle": {
+      "train": 106,
+      "validation": 23,
+      "test": 22
+    },
+    "n02113799-standard_poodle": {
+      "train": 111,
+      "validation": 24,
+      "test": 23
+    },
+    "n02113978-Mexican_hairless": {
+      "train": 105,
+      "validation": 22,
+      "test": 23
+    },
+    "n02115641-dingo": {
+      "train": 108,
+      "validation": 23,
+      "test": 24
+    },
+    "n02115913-dhole": {
+      "train": 101,
+      "validation": 22,
+      "test": 21
+    },
+    "n02116738-African_hunting_dog": {
+      "train": 118,
+      "validation": 25,
+      "test": 26
+    }
+  },
+  "audit_sha256": "fd41b639bded9f669cef172959c51583dfb4e05e8feea023ceff988f7db9cab9",
+  "checks": {
+    "no_path_overlap": true,
+    "no_exact_pixel_duplicates": true,
+    "all_classes_in_each_split": true,
+    "excluded_files_not_used": true
+  },
+  "policy": "Keep lexicographically first exact RGB copy within one class; exclude every image in exact RGB groups with conflicting classes. No source files deleted.",
+  "near_duplicates_checked": false
+}

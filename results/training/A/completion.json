@@ -1,0 +1,6 @@
+{
+  "reason": "early_stopping",
+  "last_epoch": 23,
+  "best_epoch": 18,
+  "best_f1": 0.6041821894811858
+}

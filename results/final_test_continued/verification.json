@@ -1,0 +1,20 @@
+{
+  "A": {
+    "predictions": 3068,
+    "metrics_recomputed": true,
+    "checkpoint_sha256": "9dd62cfe904eec280f53008412385c54a633e58b16d0258639469aafe6f8915a",
+    "test_split_sha256": "940d0bc7713c1246f1ce456f73ee02eb9a8d17b3dbf42a4c2f0dddec9bc164e8"
+  },
+  "B": {
+    "predictions": 3068,
+    "metrics_recomputed": true,
+    "checkpoint_sha256": "85b502787733a5d64ebb03fd09863a30bff4fee075ccfb4c31a361783a940da8",
+    "test_split_sha256": "940d0bc7713c1246f1ce456f73ee02eb9a8d17b3dbf42a4c2f0dddec9bc164e8"
+  },
+  "C": {
+    "predictions": 3068,
+    "metrics_recomputed": true,
+    "checkpoint_sha256": "405ed76452247103209b577948f1d346612652a54e9610456df786b4a4d736f3",
+    "test_split_sha256": "940d0bc7713c1246f1ce456f73ee02eb9a8d17b3dbf42a4c2f0dddec9bc164e8"
+  }
+}

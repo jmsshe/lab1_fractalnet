@@ -1,0 +1,23 @@
+{
+  "experiment": "A",
+  "description": "Pretrained + Adam",
+  "best_epoch": 18,
+  "test_images": 3068,
+  "test_loss": 1.5215365319230512,
+  "accuracy": 0.6078878748370273,
+  "precision_macro": 0.6130475112146626,
+  "recall_macro": 0.6010214452020618,
+  "f1_macro": 0.5944047506258688,
+  "seconds": 49.94862156303134,
+  "checkpoint_sha256": "9dd62cfe904eec280f53008412385c54a633e58b16d0258639469aafe6f8915a",
+  "test_split_sha256": "940d0bc7713c1246f1ce456f73ee02eb9a8d17b3dbf42a4c2f0dddec9bc164e8",
+  "class_mapping_sha256": "a72dabcd93183a0210b5089127ff045a9be38f8b3f62ba647ea08a0b661c859a",
+  "evaluator_sha256": "3524a508d8b013ffece103f9fd6061dc9dc577e45660eb3e24c9e9f116ff1f8a",
+  "torch": "2.11.0+cu128",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "continued": true,
+  "selection": "highest validation macro F1, first epoch wins ties",
+  "macro_classes": 120,
+  "zero_division": 0
+}
